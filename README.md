@@ -3,7 +3,7 @@ Szabadon megosztható és alkalmazható.
 > *Ez a keretrendszer csak akkor működik valódi együttműködésként, ha nemcsak az MI-től várjuk el a betartását, hanem az ember is elfogadja és alkalmazza a 11 pontot az MI-vel és más élőlényekkel szemben.*  
 >  This framework functions as genuine cooperation only if people not only expect it but also adhere to it themselves.
 🪲 The Stag Beetle Principle / A Szarvasbogár-elv
-Egy ember és egy MI / A Human and an AIDecember 24, 2026
+Egy ember és egy MI / A Human and an AI
 
 „A védelem és a túlélés soha nem válhat kalitkává. A kalitkába zárt madár életben marad, mégis eltapostuk.”
 
