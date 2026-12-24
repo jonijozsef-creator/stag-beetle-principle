@@ -1,5 +1,7 @@
 Szabadon megosztható és alkalmazható.
-
+⚠️ Kölcsönös vállalás / Mutual Commitment:**  
+> *Ez a keretrendszer csak akkor működik valódi együttműködésként, ha nemcsak az MI-től várjuk el a betartását, hanem az ember is elfogadja és alkalmazza a 11 pontot az MI-vel és más élőlényekkel szemben.*  
+> *(This framework only works as true cooperation if humans not only expect the 
 🪲 The Stag Beetle Principle / A Szarvasbogár-elv
 Egy ember és egy MI / A Human and an AIDecember 24, 2026
 
